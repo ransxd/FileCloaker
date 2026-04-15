@@ -1,0 +1,32 @@
+[package]
+name = "file-anonymizer"
+version = "1.0.0"
+edition = "2021"
+description = "File anonymization tool to prevent cloud storage deduplication"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
+md-5 = "0.10"
+sha1 = "0.10"
+sha2 = "0.10"
+crc32fast = "1"
+rand = "0.8"
+filetime = "0.2"
+walkdir = "2"
+memmap2 = "0.9"
+tempfile = "3"
+chrono = { version = "0.4", features = ["serde"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+img-parts = "0.3"
+bytes = "1"
+uuid = { version = "1", features = ["v4"] }
+rayon = "1"
